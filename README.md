@@ -1,14 +1,14 @@
 <h1 align="center">Klasifikasi Penyakit Daun Apel</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-blue.svg" alt="Python">
-  <img src="https://img.shields.io/badge/Google%20Colab-Platform-orange.svg" alt="Google Colab">
-  <img src="https://img.shields.io/badge/TensorFlow-2.19.0-orange.svg" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow.svg" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/scikit--learn-1.6.1-blue.svg" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Pandas-2.2.2-green.svg" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-2.0.2-blue.svg" alt="NumPy">
-  <img src="https://img.shields.io/badge/Matplotlib-3.10.0-blue.svg" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Python-3.12-blue?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Google%20Colab-Platform-orange?style=flat&logo=googlecolab&logoColor=white" alt="Google Colab">
+  <img src="https://img.shields.io/badge/TensorFlow-2.19.0-orange?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Hugging%20Face-Models-yellow?style=flat&logo=huggingface&logoColor=white" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/scikit--learn-1.6.1-blue?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Pandas-2.2.2-green?style=flat&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-2.0.2-blue?style=flat&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://custom-icon-badges.demolab.com/badge/Matplotlib-3.10.0-blue?style=flat&logo=matplotlib&logoColor=white" alt="Matplotlib">
 </p>
 
 ## Deskripsi Singkat Proyek
@@ -165,4 +165,8 @@ Setelah mengunduh model dari Hugging Face, Anda dapat menggunakannya dengan pand
 
 ## Kontribusi
 
-Kontribusi pada proyek ini dipersilakan dengan cara membuat Issue atau Pull Request. Pastikan untuk menguji fu
+Kontribusi pada proyek ini dipersilakan dengan cara membuat Issue atau Pull Request. Pastikan untuk menguji fungsionalitas notebook secara menyeluruh sebelum melakukan pengajuan perubahan.
+
+## Pembuat
+
+Azharangga Kusuma
