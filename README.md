@@ -127,7 +127,7 @@ Apple___Cedar_apple_rust       0.95      0.99      0.97       330
 
 Karena ukuran file model yang cukup besar, seluruh format model hasil latihan disimpan dan di-host di Hugging Face Model Hub, bukan di dalam repositori Git ini.
 
-[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-blue)](https://huggingface.co/azharanggakusuma/apple-leaf-disease-classification)
+[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-blue)](https://huggingface.co/azharanggakusuma/apple-leaf-disease-classification/tree/main)
 
 Di dalam repositori Hugging Face tersebut, Anda dapat mengunduh:
 1. **SavedModel (`saved_model/`)**: Format standar TensorFlow untuk deployment server.
